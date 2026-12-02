@@ -117,24 +117,6 @@ export const projects: Project[] = [
         ]
       },
       {
-        title:"Food Promotions",
-        subtitle:"Restaurant offers, menu highlights, and product-focused food graphics",
-        images:[
-          "/images/projects/social-media-designs/burger-1.png",
-          "/images/projects/social-media-designs/burger-2.png",
-          "/images/projects/social-media-designs/burger-33.png",
-          "/images/projects/social-media-designs/burger-4.png",
-          "/images/projects/social-media-designs/8.png",
-          "/images/projects/social-media-designs/9.png",
-          "/images/projects/social-media-designs/10.png",
-          "/images/projects/social-media-designs/11.png",
-          "/images/projects/social-media-designs/14.png",
-          "/images/projects/social-media-designs/16.png",
-          "/images/projects/social-media-designs/17.png",
-          "/images/projects/social-media-designs/18.png",
-        ]
-      },
-      {
         title:"Food Menu",
         subtitle:"Structured menu layouts featuring food selections, pricing, and clear visual hierarchy",
         images:[
@@ -239,10 +221,6 @@ export const projects: Project[] = [
       "/images/projects/student-campaign-posters/7.png",
       "/images/projects/student-campaign-posters/8.png",
       "/images/projects/student-campaign-posters/9.png",
-      "/images/projects/student-campaign-posters/10.png",
-      "/images/projects/student-campaign-posters/11.png",
-      "/images/projects/student-campaign-posters/12.png",
-      "/images/projects/student-campaign-posters/13.png",
       "/images/projects/student-campaign-posters/14.png",
       "/images/projects/student-campaign-posters/15.png",
       "/images/projects/student-campaign-posters/16.png",
